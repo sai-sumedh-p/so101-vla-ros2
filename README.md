@@ -54,7 +54,7 @@
 - [ ] **Final Completion (Mar 15, 2027):** Full Physical AI manipulation + quantitative benchmarks
 
 ## Team
-- **Sai Sumedh** (Project Lead) — [@sai-sumedh-p](https://github.com/sai-sumedh-p)
+- **Sai Sumedh**  — [@sai-sumedh-p](https://github.com/sai-sumedh-p)
 - **Teammate 2** — `[GitHub Link]`
 - **Teammate 3** — `[GitHub Link]`
 - **Teammate 4** — `[GitHub Link]`
