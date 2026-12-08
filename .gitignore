@@ -1,0 +1,50 @@
+# --- ROS 2 Workspace Build Artifacts (Never commit) ---
+ros2_ws/build/
+ros2_ws/install/
+ros2_ws/log/
+
+# --- Python & Virtual Environments ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# --- AI Model Weights, Datasets & Telemetry Logs ---
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+*.parquet
+*.hdf5
+*.h5
+*.bag
+*.mcap
+outputs/
+checkpoints/
+wandb/
+runs/
+logs/
+
+# --- Raw Videos (Keep only lightweight GIFs/screenshots in media/) ---
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# --- Simulators (Isaac Sim / MuJoCo caches) ---
+*.usd.bak
+.isaac_cache/
+__isaac_cache__/
+
+# --- OS & Editor Clutter ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*~
